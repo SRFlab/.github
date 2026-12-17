@@ -155,5 +155,10 @@ We welcome motivated **undergraduate students, Master's and Ph.D. candidates, vi
   <sub><i>Automated daily visualization of maintainer open-source contributions via GitHub Actions.</i></sub>
 </p>
 
+<!-- 🐮 吉祥物收尾横幅（司牧智能助手，与整体 Ocean Intelligence 视觉统一） -->
+<p align="center">
+  <img src="https://raw.githubusercontent.com/sail-nwafu/.github/main/assets/mascot-banner.png" alt="SAIL Lab Mascot — Simu AI Partner" width="100%" />
+</p>
+
 <!-- 🌊 底部波浪 -->
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:19B3A6,50:14607F,100:0D3B66&height=120&section=footer" width="100%" alt="SAIL Lab Footer"/>

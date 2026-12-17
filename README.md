@@ -13,7 +13,9 @@
 │   ├── logo.png                    # 课题组纯白底 Logo（512×512，可直接上传为 Organization 头像）
 │   ├── logo-transparent.png        # 课题组透明底高清 Logo（1024×1024，适合 PPT、海报、文档）
 │   ├── hero-banner.svg             # 主页视觉横幅（矢量高清，亮/暗主题均清晰）
-│   └── research-framework.svg      # 感知—解析—决策—执行研究闭环矢量图
+│   ├── research-framework.svg      # 感知—解析—决策—执行研究闭环矢量图
+│   ├── mascot.png                  # 司牧智能助手透明底原图
+│   └── mascot-banner.png           # 主页底部吉祥物收尾横幅（Ocean Intelligence 风格）
 ├── profile/
 │   └── README.md                   # 组织主页核心渲染文件（GitHub Overview 自动展示）
 └── README.md                       # 本说明文档
