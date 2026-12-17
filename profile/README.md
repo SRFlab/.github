@@ -2,11 +2,8 @@
   SAIL Lab @ NWAFU · GitHub Organization Profile README
   渲染位置：https://github.com/sail-nwafu 的 Overview 标签
   注意：
-    1. 本文件必须位于 `.github` 仓库的 `profile/README.md`；
-       根目录的 README.md 不会显示在组织主页。
-    2. 组织主页引用的本地图片必须使用 raw.githubusercontent.com 绝对地址，
-       否则相对路径会 404。
-    3. 如更换了组织名（默认为 sail-nwafu），请全局替换本文件中的 `sail-nwafu`。
+    1. 本文件必须位于 `.github` 仓库的 `profile/README.md`。
+    2. 组织主页引用的本地图片必须使用 raw.githubusercontent.com 绝对地址。
 ============================================================ -->
 
 <!-- 🌊 顶部波浪头图（Ocean Intelligence：#0D3B66 -> #14607F -> #19B3A6） -->
@@ -27,6 +24,16 @@
   <img src="https://komarev.com/ghpvc/?username=sail-nwafu&color=19B3A6&style=flat-square&label=visitors" alt="Visitors"/>
 </p>
 
+<!-- 🧭 快速导航锚点 -->
+<p>
+  <a href="#-about-us"><b>About Us</b></a> ·
+  <a href="#-research-areas"><b>Research Areas</b></a> ·
+  <a href="#-featured-projects"><b>Projects</b></a> ·
+  <a href="#-repositories"><b>Repositories</b></a> ·
+  <a href="#-technology-stack"><b>Tech Stack</b></a> ·
+  <a href="#-join-us"><b>Join Us</b></a>
+</p>
+
 </div>
 
 ---
@@ -42,6 +49,28 @@ We are an interdisciplinary research group at the **College of Animal Science an
 <p align="center">
   <img src="https://raw.githubusercontent.com/sail-nwafu/.github/main/assets/hero-banner.svg" alt="SAIL Lab — AI for Animal Science" width="100%" />
 </p>
+
+<!-- 🐮 互动小彩蛋：点击展开 cowsay 欢迎语 -->
+<details>
+  <summary><b>🐮 Easter Egg · Say Moo to SAIL Lab!</b></summary>
+
+```text
+ ___________________________________________________________
+/  Moo~ Welcome aboard SAIL Lab @ NWAFU!                    \
+|  Where Animal Science sails with AI, Multimodal Sensing,  |
+\  Foundation Models & Intelligent Farm Digital Twins.      /
+ -----------------------------------------------------------
+        \   ^__^
+         \  (oo)\_______
+            (__)\       )\/\
+                ||----w |
+                ||     ||
+```
+
+> ⚓ *"See the herd, understand biology, empower the farm."*
+> 🌟 Interested in **AI for Animal Science**? Star our projects, explore our repos, or drop us a line!
+
+</details>
 
 ---
 
@@ -67,8 +96,8 @@ We are an interdisciplinary research group at the **College of Animal Science an
 | Project | Domain | Description | Status |
 |---|---|---|---|
 | **Simu-LLM** *(司牧大模型)* | 🧠 Foundation Models | Domain-specific foundation models for intelligent livestock farming. | ![Status](https://img.shields.io/badge/Status-In_Development-14607F?style=flat-square) |
-| **DairyDisease-KG** | 📚 Knowledge Graph | Structured veterinary knowledge graph for dairy cattle diseases and knowledge retrieval. | ![Status](https://img.shields.io/badge/Status-Active_Research-19B3A6?style=flat-square) |
-| **DairyDiagnosis-Agent** | 🤖 AI Agents | Knowledge-enhanced LLM agent for early dairy cattle disease diagnosis and veterinary decision support. | ![Status](https://img.shields.io/badge/Status-Active_Research-19B3A6?style=flat-square) |
+| **DairyDisease-KG** | 📚 Knowledge Graph | Structured veterinary knowledge graph (193 diseases, 2,496 triples, 38 attributes). | ![Status](https://img.shields.io/badge/Status-Active_Research-19B3A6?style=flat-square) |
+| **DairyDiagnosis-Agent** | 🤖 AI Agents | Knowledge-enhanced LLM agent for early dairy cattle disease diagnosis & decision support. | ![Status](https://img.shields.io/badge/Status-Active_Research-19B3A6?style=flat-square) |
 | **Cow-ReID** | 👁️ Computer Vision | Vision-based individual identification and re-identification of dairy cattle. | ![Status](https://img.shields.io/badge/Status-In_Development-14607F?style=flat-square) |
 | **DairyBCS** | 🧬 Phenotyping | Automated body condition scoring for dairy cattle using computer vision. | ![Status](https://img.shields.io/badge/Status-In_Development-14607F?style=flat-square) |
 | **Livestock-Bioacoustics** | 🎙️ Bioacoustics | Animal vocalization analysis and behavioral understanding. | ![Status](https://img.shields.io/badge/Status-In_Development-14607F?style=flat-square) |
@@ -80,7 +109,8 @@ We are an interdisciplinary research group at the **College of Animal Science an
 
 ## 📦 Repositories
 
-Our open-source repositories are organized via unified naming conventions and GitHub Topics:
+<details open>
+  <summary><b>🗂️ Browse by Category（按命名前缀与 GitHub Topics 索引）</b></summary>
 
 | Category | Naming Prefix | Description |
 |---|---|---|
@@ -91,11 +121,14 @@ Our open-source repositories are organized via unified naming conventions and Gi
 | 🏗️ [**Systems**](https://github.com/orgs/sail-nwafu/repositories?q=topic%3Asystem) | `system-*` | Farm digital twins, management platforms, and hardware-software integrated systems |
 | 📚 [**Education**](https://github.com/orgs/sail-nwafu/repositories?q=topic%3Aeducation) | `edu-*` | Tutorials, courses, practical handbooks, and technical documentation |
 
+</details>
+
 ---
 
 ## 📄 Selected Publications
 
-> 📌 *Selected peer-reviewed papers and preprints will be updated here with code and DOI links.*
+> [!NOTE]
+> Selected peer-reviewed papers, preprints, and open benchmarks will be continuously updated here with DOI and reproducible code links.
 
 <!--
 示例格式（确认论文清单后取消注释并替换）：
@@ -108,16 +141,19 @@ Our open-source repositories are organized via unified naming conventions and Gi
 
 <div align="center">
 
-![Python](https://img.shields.io/badge/Python-0D3B66?style=flat-square&logo=python&logoColor=white)
-![PyTorch](https://img.shields.io/badge/PyTorch-0D3B66?style=flat-square&logo=pytorch&logoColor=white)
-![OpenCV](https://img.shields.io/badge/OpenCV-14607F?style=flat-square&logo=opencv&logoColor=white)
-![YOLO](https://img.shields.io/badge/YOLO-14607F?style=flat-square&logo=ultralytics&logoColor=white)
-![Neo4j](https://img.shields.io/badge/Neo4j-14607F?style=flat-square&logo=neo4j&logoColor=white)
-![ONNX](https://img.shields.io/badge/ONNX-19B3A6?style=flat-square&logo=onnx&logoColor=white)
-![Three.js](https://img.shields.io/badge/Three.js-19B3A6?style=flat-square&logo=threedotjs&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-19B3A6?style=flat-square&logo=docker&logoColor=white)
-![NVIDIA](https://img.shields.io/badge/NVIDIA_CUDA-0D3B66?style=flat-square&logo=nvidia&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-14607F?style=flat-square&logo=githubactions&logoColor=white)
+<!-- 质感圆角图标阵列（skillicons.dev） -->
+<p>
+  <img src="https://skillicons.dev/icons?i=py,pytorch,opencv,docker,threejs,linux,git,githubactions&perline=8" alt="Core Tech Stack"/>
+</p>
+
+<!-- 领域专有技术徽章 -->
+<p>
+  <img src="https://img.shields.io/badge/Ultralytics_YOLO-0D3B66?style=flat-square&logo=ultralytics&logoColor=white" alt="YOLO"/>
+  <img src="https://img.shields.io/badge/Neo4j_Knowledge_Graph-14607F?style=flat-square&logo=neo4j&logoColor=white" alt="Neo4j"/>
+  <img src="https://img.shields.io/badge/ONNX_Runtime-19B3A6?style=flat-square&logo=onnx&logoColor=white" alt="ONNX"/>
+  <img src="https://img.shields.io/badge/NVIDIA_CUDA-0D3B66?style=flat-square&logo=nvidia&logoColor=white" alt="NVIDIA"/>
+  <img src="https://img.shields.io/badge/Hugging_Face-14607F?style=flat-square&logo=huggingface&logoColor=white" alt="HuggingFace"/>
+</p>
 
 </div>
 
@@ -125,9 +161,10 @@ Our open-source repositories are organized via unified naming conventions and Gi
 
 ## 🤝 Join Us
 
-We welcome motivated **undergraduate students, Master's and Ph.D. candidates, visiting researchers, and collaborators** with backgrounds in animal science, computer science, artificial intelligence, agricultural engineering, and related fields. We are also open to international academic collaborations and industry partnerships.
-
-欢迎动物科学、计算机科学、人工智能、农业工程等相关专业的**本科生、硕士生、博士生及访问学者**加入团队，同时欢迎国内外科研机构与企业开展学术交流与产业合作。
+> [!TIP]
+> **We are actively recruiting!** We welcome motivated **undergraduate students, Master's & Ph.D. candidates, visiting researchers, and collaborators** with backgrounds in animal science, computer science, AI, agricultural engineering, and related disciplines.
+>
+> **长期欢迎**动物科学、计算机科学、人工智能、农业工程等相关专业的**本科生、硕士生、博士生及访问学者**加入团队，同时欢迎国内外科研机构与企业开展学术交流与产业合作！
 
 ## 📮 Contact
 
@@ -136,16 +173,12 @@ We welcome motivated **undergraduate students, Master's and Ph.D. candidates, vi
 - **Location**: Yangling, Shaanxi, China
 - **Email**: [limanfei@nwafu.edu.cn](mailto:limanfei@nwafu.edu.cn)
 - **College Website**: [https://dkxy.nwafu.edu.cn/](https://dkxy.nwafu.edu.cn/)
-<!-- 课题组独立官网上线后可取消注释：
-- **Lab Website**: [https://your-lab-website.org](https://your-lab-website.org)
--->
 
 ---
 
 ## 🐍 Open Source Activity
 
-<!-- 贡献贪吃蛇动画由 .github/workflows/snake.yml 每日生成并推送到 output 分支
-     注：Platane/snk 仅支持个人账号，因此该图展示课题组开源维护者的个人贡献活跃度 -->
+<!-- 贡献贪吃蛇动画由 .github/workflows/snake.yml 每日生成并推送到 output 分支 -->
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sail-nwafu/.github/output/github-snake-dark.svg" />
   <img src="https://raw.githubusercontent.com/sail-nwafu/.github/output/github-snake.svg" alt="Open Source Contribution Snake" width="100%"/>
