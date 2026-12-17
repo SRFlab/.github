@@ -1,0 +1,44 @@
+# SAIL Lab @ NWAFU · GitHub Contribution Snake Workflow
+# 路径要求：必须位于 `.github` 仓库的 `.github/workflows/snake.yml`
+#
+# ⚠️ 上线前必改项：
+#   1. 将下方 `github_user_name` 替换为课题组负责人的个人 GitHub 用户名或维护者个人账号
+#      （Platane/snk 仅支持个人用户，不能填组织名 sail-nwafu）
+#   2. 确保仓库开启了 Actions 写入权限：
+#      Settings -> Actions -> General -> Workflow permissions -> Read and write permissions
+
+name: Generate Contribution Snake
+
+on:
+  schedule:
+    - cron: "0 0 * * *"   # 每天 UTC 00:00 自动运行一次
+  workflow_dispatch:       # 支持在 Actions 页面手动点击运行
+  push:
+    branches: [main]
+
+permissions:
+  contents: write
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+
+    steps:
+      - name: Generate snake animations
+        uses: Platane/snk/svg-only@v3
+        with:
+          github_user_name: yzy1421  # ← 替换为个人 GitHub 用户名
+          outputs: |
+            dist/github-snake.svg?color_snake=#14607F&color_dots=#ebedf0,#b6e7dc,#75cbb6,#269e99,#14607f
+            dist/github-snake-dark.svg?palette=github-dark&color_snake=#19B3A6
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Publish snake animations to output branch
+        uses: crazy-max/ghaction-github-pages@v4
+        with:
+          target_branch: output
+          build_dir: dist
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
