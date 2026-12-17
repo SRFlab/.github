@@ -1,6 +1,6 @@
-# SAIL Lab @ NWAFU — Organization Profile Repository (`.github`)
+# SRFlab (Smart Ruminant Farming Lab) @ NWAFU — Organization Profile Repository (`.github`)
 
-本仓库用于配置 **SAIL Lab (Smart Animal Intelligence Lab · 智慧畜牧与动物智能实验室)** 的 GitHub 组织主页。
+本仓库用于配置 **SRFlab (Smart Ruminant Farming Lab · 智慧反刍动物养殖实验室)** 的 GitHub 组织主页。
 
 ## 目录结构
 
@@ -27,8 +27,8 @@
    - 点击 GitHub 右上角 `+` → **New organization** → 选择免费版（Free）。
    - Organization 名称建议填写 `sail-nwafu`（已确认当前未被占用）。
    - 进入组织 **Settings → Profile**，填写：
-     - **Display name**: `SAIL Lab @ NWAFU`
-     - **Description**: `AI for Animal Science · Precision Livestock Farming · Digital Twins`
+     - **Display name**: `SRFlab @ NWAFU`
+     - **Description**: `Smart Ruminant Farming Lab · AI for Animal Science · Digital Twins`
      - **Email**: `limanfei@nwafu.edu.cn`
      - **Location**: `Yangling, Shaanxi, China`
      - **Profile picture**: 上传本仓库 `assets/logo.png`
@@ -42,7 +42,7 @@
    ```bash
    git init -b main
    git add .
-   git commit -m "feat: initialize SAIL Lab organization profile"
+   git commit -m "feat: initialize SRFlab organization profile"
    git remote add origin https://github.com/sail-nwafu/.github.git
    git push -u origin main
    ```

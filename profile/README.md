@@ -1,5 +1,5 @@
 <!-- ============================================================
-  SAIL Lab @ NWAFU · GitHub Organization Profile README
+  SRFlab (Smart Ruminant Farming Lab) @ NWAFU · GitHub Organization Profile README
   渲染位置：https://github.com/sail-nwafu 的 Overview 标签
   注意：
     1. 本文件必须位于 `.github` 仓库的 `profile/README.md`。
@@ -7,19 +7,19 @@
 ============================================================ -->
 
 <!-- 🌊 顶部波浪头图（Ocean Intelligence：#0D3B66 -> #14607F -> #19B3A6） -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D3B66,50:14607F,100:19B3A6&height=230&section=header&text=SAIL%20LAB&fontSize=72&fontColor=ffffff&animation=fadeIn&desc=Smart%20Animal%20Intelligence%20Lab%20%C2%B7%20NWAFU&descSize=20&descAlignY=70&descColor=d6f4f2" width="100%" alt="SAIL Lab Header"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D3B66,50:14607F,100:19B3A6&height=230&section=header&text=SRFlab&fontSize=72&fontColor=ffffff&animation=fadeIn&desc=Smart%20Ruminant%20Farming%20Lab%20%C2%B7%20NWAFU&descSize=20&descAlignY=70&descColor=d6f4f2" width="100%" alt="SRFlab Header"/>
 
 <div align="center">
 
 <!-- ⌨️ 打字机动态标语 -->
 <a href="#-research-areas">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1400&color=19B3A6&center=true&vCenter=true&width=720&lines=Empowering+Animal+Science+with+AI.;From+Animal+Perception+to+Intelligent+Decisions.;Building+the+Future+of+Intelligent+Livestock+Farming." alt="SAIL Lab Slogans"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1400&color=19B3A6&center=true&vCenter=true&width=720&lines=Empowering+Ruminant+Farming+with+AI.;From+Animal+Perception+to+Intelligent+Decisions.;Building+the+Future+of+Smart+Ruminant+Farming." alt="SRFlab Slogans"/>
 </a>
 
 <!-- 🏷️ 单位与核心方向徽章 -->
 <p>
   <a href="https://dkxy.nwafu.edu.cn/"><img src="https://img.shields.io/badge/Northwest_A%26F_University-College_of_Animal_Science_%26_Technology-0D3B66?style=flat-square&logo=academia&logoColor=white" alt="NWAFU"/></a>
-  <img src="https://img.shields.io/badge/AI_for_Animal_Science-Precision_Livestock_Farming-14607F?style=flat-square&logo=openai&logoColor=white" alt="AI for Animal Science"/>
+  <img src="https://img.shields.io/badge/AI_for_Animal_Science-Smart_Ruminant_Farming-14607F?style=flat-square&logo=openai&logoColor=white" alt="Smart Ruminant Farming"/>
   <img src="https://img.shields.io/badge/Multimodal_Sensing-LLM_%26_Digital_Twins-19B3A6?style=flat-square" alt="Multimodal Sensing & Digital Twins"/>
   <img src="https://komarev.com/ghpvc/?username=sail-nwafu&color=19B3A6&style=flat-square&label=visitors" alt="Visitors"/>
 </p>
@@ -40,25 +40,25 @@
 
 ## 🧭 About Us
 
-> **SAIL** = **S**mart · **A**nimal · **I**ntelligence · **L**ab — **智慧畜牧与动物智能实验室**
+> **SRFlab** = **S**mart **R**uminant **F**arming **Lab** — **智慧反刍动物养殖实验室**
 
 We are an interdisciplinary research group at the **College of Animal Science and Technology, Northwest A&F University (NWAFU)**, China. Our research lies at the intersection of **animal science**, **artificial intelligence**, and **agricultural engineering**. By integrating multimodal sensing, computer vision, large language models, knowledge engineering, and digital twin technologies, we bridge the gap between animal perception, biological understanding, and intelligent farm decision-making.
 
 我们是**西北农林科技大学动物科技学院**的一支交叉学科研究团队，聚焦**动物多模态感知与牧场智慧决策**，融合计算机视觉、物联网、大语言模型、知识工程与数字孪生等技术，构建贯通“动物感知—生物学解析—智能决策—精准调控”的智慧牧业技术体系，推动畜牧业向高效、绿色、智能化方向发展。
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/sail-nwafu/.github/main/assets/hero-banner.svg" alt="SAIL Lab — AI for Animal Science" width="100%" />
+  <img src="https://raw.githubusercontent.com/sail-nwafu/.github/main/assets/hero-banner.svg" alt="SRFlab — Smart Ruminant Farming Lab" width="100%" />
 </p>
 
 <!-- 🐮 互动小彩蛋：点击展开 cowsay 欢迎语 -->
 <details>
-  <summary><b>🐮 Easter Egg · Say Moo to SAIL Lab!</b></summary>
+  <summary><b>🐮 Easter Egg · Say Moo to SRFlab!</b></summary>
 
 ```text
  ___________________________________________________________
-/  Moo~ Welcome aboard SAIL Lab @ NWAFU!                    \
-|  Where Animal Science sails with AI, Multimodal Sensing,  |
-\  Foundation Models & Intelligent Farm Digital Twins.      /
+/  Moo~ Welcome to SRFlab @ NWAFU!                          \
+|  Smart Ruminant Farming Lab — where Animal Science meets  |
+\  AI, Multimodal Sensing, LLMs & Farm Digital Twins.       /
  -----------------------------------------------------------
         \   ^__^
          \  (oo)\_______
@@ -67,8 +67,8 @@ We are an interdisciplinary research group at the **College of Animal Science an
                 ||     ||
 ```
 
-> ⚓ *"See the herd, understand biology, empower the farm."*
-> 🌟 Interested in **AI for Animal Science**? Star our projects, explore our repos, or drop us a line!
+> 🌾 *"See the herd, understand biology, empower the farm."*
+> 🌟 Interested in **Smart Ruminant Farming & AI**? Star our projects, explore our repos, or drop us a line!
 
 </details>
 
@@ -84,7 +84,7 @@ We are an interdisciplinary research group at the **College of Animal Science an
 | 🌐 | **Digital Twins & Intelligent Farm Management**<br/><sub>牧场数字孪生与智慧决策</sub> | `Digital Twins` · `Co-simulation` · `Mechanistic Models` · `Data Assimilation` · `Optimization` · `Cyber-Physical Systems` |
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/sail-nwafu/.github/main/assets/research-framework.svg" alt="SAIL Lab Research Loop: Perception, Understanding, Intelligence, Decision & Action" width="100%" />
+  <img src="https://raw.githubusercontent.com/sail-nwafu/.github/main/assets/research-framework.svg" alt="SRFlab Research Loop: Perception, Understanding, Intelligence, Decision & Action" width="100%" />
 </p>
 
 ---
@@ -190,8 +190,8 @@ We are an interdisciplinary research group at the **College of Animal Science an
 
 <!-- 🐮 吉祥物收尾横幅（司牧智能助手，与整体 Ocean Intelligence 视觉统一） -->
 <p align="center">
-  <img src="https://raw.githubusercontent.com/sail-nwafu/.github/main/assets/mascot-banner.png" alt="SAIL Lab Mascot — Simu AI Partner" width="100%" />
+  <img src="https://raw.githubusercontent.com/sail-nwafu/.github/main/assets/mascot-banner.png" alt="SRFlab Mascot — Simu AI Partner" width="100%" />
 </p>
 
 <!-- 🌊 底部波浪 -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:19B3A6,50:14607F,100:0D3B66&height=120&section=footer" width="100%" alt="SAIL Lab Footer"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:19B3A6,50:14607F,100:0D3B66&height=120&section=footer" width="100%" alt="SRFlab Footer"/>
