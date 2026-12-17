@@ -25,7 +25,7 @@
 
 1. **创建 GitHub Organization**
    - 点击 GitHub 右上角 `+` → **New organization** → 选择免费版（Free）。
-   - Organization 名称建议填写 `sail-nwafu`（已确认当前未被占用）。
+   - Organization 名称填写 `SRFlab`。
    - 进入组织 **Settings → Profile**，填写：
      - **Display name**: `SRFlab @ NWAFU`
      - **Description**: `Smart Ruminant Farming Lab · AI for Animal Science · Digital Twins`
@@ -33,17 +33,17 @@
      - **Location**: `Yangling, Shaanxi, China`
      - **Profile picture**: 上传本仓库 `assets/logo.png`
 2. **创建特殊仓库 `.github`**
-   - 在 `sail-nwafu` 组织下新建一个 **Public** 仓库，仓库名严格设为 `.github`。
+   - 在 `SRFlab` 组织下新建一个 **Public** 仓库，仓库名严格设为 `.github`。
 3. **修改待确认占位符**
    - 在 `.github/workflows/snake.yml` 中，把 `YOUR_GITHUB_USERNAME` 改为负责维护的**个人 GitHub 用户名**（如暂不需要贪吃蛇，也可删除该段及工作流）。
    - 在 `profile/README.md` 中，按需补充 `Selected Publications` 论文清单，以及（如有）课题组独立官网链接。
-   - 若组织名未用 `sail-nwafu`，请在 `profile/README.md` 中全局替换为实际组织名。
+   - 若后续更换组织名，请在 `profile/README.md` 中全局替换为实际组织名。
 4. **推送代码到 GitHub**
    ```bash
    git init -b main
    git add .
    git commit -m "feat: initialize SRFlab organization profile"
-   git remote add origin https://github.com/sail-nwafu/.github.git
+   git remote add origin https://github.com/SRFlab/.github.git
    git push -u origin main
    ```
 5. **开启 Actions 权限并生成贪吃蛇动画**

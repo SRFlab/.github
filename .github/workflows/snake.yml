@@ -3,7 +3,7 @@
 #
 # ⚠️ 上线前必改项：
 #   1. 将下方 `github_user_name` 替换为课题组负责人的个人 GitHub 用户名或维护者个人账号
-#      （Platane/snk 仅支持个人用户，不能填组织名 sail-nwafu）
+#      （Platane/snk 仅支持个人用户，不能填组织名 SRFlab）
 #   2. 确保仓库开启了 Actions 写入权限：
 #      Settings -> Actions -> General -> Workflow permissions -> Read and write permissions
 

@@ -1,6 +1,6 @@
 <!-- ============================================================
   SRFlab (Smart Ruminant Farming Lab) @ NWAFU · GitHub Organization Profile README
-  渲染位置：https://github.com/sail-nwafu 的 Overview 标签
+  渲染位置：https://github.com/SRFlab 的 Overview 标签
   注意：
     1. 本文件必须位于 `.github` 仓库的 `profile/README.md`。
     2. 组织主页引用的本地图片必须使用 raw.githubusercontent.com 绝对地址。
@@ -21,7 +21,7 @@
   <a href="https://dkxy.nwafu.edu.cn/"><img src="https://img.shields.io/badge/Northwest_A%26F_University-College_of_Animal_Science_%26_Technology-0D3B66?style=flat-square&logo=academia&logoColor=white" alt="NWAFU"/></a>
   <img src="https://img.shields.io/badge/AI_for_Animal_Science-Smart_Ruminant_Farming-14607F?style=flat-square&logo=openai&logoColor=white" alt="Smart Ruminant Farming"/>
   <img src="https://img.shields.io/badge/Multimodal_Sensing-LLM_%26_Digital_Twins-19B3A6?style=flat-square" alt="Multimodal Sensing & Digital Twins"/>
-  <img src="https://komarev.com/ghpvc/?username=sail-nwafu&color=19B3A6&style=flat-square&label=visitors" alt="Visitors"/>
+  <img src="https://komarev.com/ghpvc/?username=SRFlab&color=19B3A6&style=flat-square&label=visitors" alt="Visitors"/>
 </p>
 
 <!-- 🧭 快速导航锚点 -->
@@ -47,7 +47,7 @@ We are an interdisciplinary research group at the **College of Animal Science an
 我们是**西北农林科技大学动物科技学院**的一支交叉学科研究团队，聚焦**动物多模态感知与牧场智慧决策**，融合计算机视觉、物联网、大语言模型、知识工程与数字孪生等技术，构建贯通“动物感知—生物学解析—智能决策—精准调控”的智慧牧业技术体系，推动畜牧业向高效、绿色、智能化方向发展。
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/sail-nwafu/.github/main/assets/hero-banner.svg" alt="SRFlab — Smart Ruminant Farming Lab" width="100%" />
+  <img src="https://raw.githubusercontent.com/SRFlab/.github/main/assets/hero-banner.svg" alt="SRFlab — Smart Ruminant Farming Lab" width="100%" />
 </p>
 
 <!-- 🐮 互动小彩蛋：点击展开 cowsay 欢迎语 -->
@@ -84,14 +84,14 @@ We are an interdisciplinary research group at the **College of Animal Science an
 | 🌐 | **Digital Twins & Intelligent Farm Management**<br/><sub>牧场数字孪生与智慧决策</sub> | `Digital Twins` · `Co-simulation` · `Mechanistic Models` · `Data Assimilation` · `Optimization` · `Cyber-Physical Systems` |
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/sail-nwafu/.github/main/assets/research-framework.svg" alt="SRFlab Research Loop: Perception, Understanding, Intelligence, Decision & Action" width="100%" />
+  <img src="https://raw.githubusercontent.com/SRFlab/.github/main/assets/research-framework.svg" alt="SRFlab Research Loop: Perception, Understanding, Intelligence, Decision & Action" width="100%" />
 </p>
 
 ---
 
 ## 🚀 Featured Projects
 
-<!-- 项目正式开源后，将项目名改为超链接，例如 [`Simu-LLM`](https://github.com/sail-nwafu/Simu-LLM) -->
+<!-- 项目正式开源后，将项目名改为超链接，例如 [`Simu-LLM`](https://github.com/SRFlab/Simu-LLM) -->
 
 | Project | Domain | Description | Status |
 |---|---|---|---|
@@ -114,12 +114,12 @@ We are an interdisciplinary research group at the **College of Animal Science an
 
 | Category | Naming Prefix | Description |
 |---|---|---|
-| 🧰 [**Tools**](https://github.com/orgs/sail-nwafu/repositories?q=topic%3Atool) | `tool-*` | Data processing, annotation, training, deployment, and research utilities |
-| 📄 [**Papers**](https://github.com/orgs/sail-nwafu/repositories?q=topic%3Apaper) | `paper-*` | Official code, reproducibility scripts, and supplementary materials for publications |
-| 📊 [**Datasets**](https://github.com/orgs/sail-nwafu/repositories?q=topic%3Adataset) | `dataset-*` | Public benchmarks for animal vision, bioacoustics, behavior, and health |
-| 🤖 [**Models & Agents**](https://github.com/orgs/sail-nwafu/repositories?q=topic%3Amodel) | `model-*` / `agent-*` | Deep learning models, livestock foundation models, and AI agents |
-| 🏗️ [**Systems**](https://github.com/orgs/sail-nwafu/repositories?q=topic%3Asystem) | `system-*` | Farm digital twins, management platforms, and hardware-software integrated systems |
-| 📚 [**Education**](https://github.com/orgs/sail-nwafu/repositories?q=topic%3Aeducation) | `edu-*` | Tutorials, courses, practical handbooks, and technical documentation |
+| 🧰 [**Tools**](https://github.com/orgs/SRFlab/repositories?q=topic%3Atool) | `tool-*` | Data processing, annotation, training, deployment, and research utilities |
+| 📄 [**Papers**](https://github.com/orgs/SRFlab/repositories?q=topic%3Apaper) | `paper-*` | Official code, reproducibility scripts, and supplementary materials for publications |
+| 📊 [**Datasets**](https://github.com/orgs/SRFlab/repositories?q=topic%3Adataset) | `dataset-*` | Public benchmarks for animal vision, bioacoustics, behavior, and health |
+| 🤖 [**Models & Agents**](https://github.com/orgs/SRFlab/repositories?q=topic%3Amodel) | `model-*` / `agent-*` | Deep learning models, livestock foundation models, and AI agents |
+| 🏗️ [**Systems**](https://github.com/orgs/SRFlab/repositories?q=topic%3Asystem) | `system-*` | Farm digital twins, management platforms, and hardware-software integrated systems |
+| 📚 [**Education**](https://github.com/orgs/SRFlab/repositories?q=topic%3Aeducation) | `edu-*` | Tutorials, courses, practical handbooks, and technical documentation |
 
 </details>
 
@@ -132,7 +132,7 @@ We are an interdisciplinary research group at the **College of Animal Science an
 
 <!--
 示例格式（确认论文清单后取消注释并替换）：
-- **Title of Paper**, *Journal / Conference Name*, Year. [[Paper]](https://doi.org/...) [[Code]](https://github.com/sail-nwafu/...)
+- **Title of Paper**, *Journal / Conference Name*, Year. [[Paper]](https://doi.org/...) [[Code]](https://github.com/SRFlab/...)
 -->
 
 ---
@@ -180,8 +180,8 @@ We are an interdisciplinary research group at the **College of Animal Science an
 
 <!-- 贡献贪吃蛇动画由 .github/workflows/snake.yml 每日生成并推送到 output 分支 -->
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sail-nwafu/.github/output/github-snake-dark.svg" />
-  <img src="https://raw.githubusercontent.com/sail-nwafu/.github/output/github-snake.svg" alt="Open Source Contribution Snake" width="100%"/>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/SRFlab/.github/output/github-snake-dark.svg" />
+  <img src="https://raw.githubusercontent.com/SRFlab/.github/output/github-snake.svg" alt="Open Source Contribution Snake" width="100%"/>
 </picture>
 
 <p align="center">
@@ -190,7 +190,7 @@ We are an interdisciplinary research group at the **College of Animal Science an
 
 <!-- 🐮 吉祥物收尾横幅（司牧智能助手，与整体 Ocean Intelligence 视觉统一） -->
 <p align="center">
-  <img src="https://raw.githubusercontent.com/sail-nwafu/.github/main/assets/mascot-banner.png" alt="SRFlab Mascot — Simu AI Partner" width="100%" />
+  <img src="https://raw.githubusercontent.com/SRFlab/.github/main/assets/mascot-banner.png" alt="SRFlab Mascot — Simu AI Partner" width="100%" />
 </p>
 
 <!-- 🌊 底部波浪 -->
