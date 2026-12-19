@@ -40,7 +40,7 @@
 
 ## 🧭 About Us
 
-> **SRFlab** = **S**mart **R**uminant **F**arming **Lab** — **智慧反刍动物养殖实验室**
+> **SRFlab** = **S**mart **R**uminant **F**arming **Lab** — **西农智牧实验室**
 
 We are an interdisciplinary research group at the **College of Animal Science and Technology, Northwest A&F University (NWAFU)**, China. Our research lies at the intersection of **animal science**, **artificial intelligence**, and **agricultural engineering**. By integrating multimodal sensing, computer vision, large language models, knowledge engineering, and digital twin technologies, we bridge the gap between animal perception, biological understanding, and intelligent farm decision-making.
 

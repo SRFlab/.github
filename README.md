@@ -1,6 +1,6 @@
 # SRFlab (Smart Ruminant Farming Lab) @ NWAFU — Organization Profile Repository (`.github`)
 
-本仓库用于配置 **SRFlab (Smart Ruminant Farming Lab · 智慧反刍动物养殖实验室)** 的 GitHub 组织主页。
+本仓库用于配置 **SRFlab (Smart Ruminant Farming Lab · 西农智牧实验室)** 的 GitHub 组织主页。
 
 ## 目录结构
 
