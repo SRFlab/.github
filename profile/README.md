@@ -162,9 +162,9 @@ We are an interdisciplinary research group at the **College of Animal Science an
 ## 🤝 Join Us
 
 > [!TIP]
-> **We are actively recruiting!** We welcome motivated **undergraduate students, Master's & Ph.D. candidates, visiting researchers, and collaborators** with backgrounds in animal science, computer science, AI, agricultural engineering, and related disciplines.
+> **We are actively recruiting!** We welcome motivated **undergraduate students, Master's & Ph.D. candidates, visiting researchers, and collaborators** with backgrounds in smart animal husbandry, animal science, computer science, AI, agricultural engineering, and related disciplines.
 >
-> **长期欢迎**动物科学、计算机科学、人工智能、农业工程等相关专业的**本科生、硕士生、博士生及访问学者**加入团队，同时欢迎国内外科研机构与企业开展学术交流与产业合作！
+> **长期欢迎**智慧牧业、动物科学、计算机科学、人工智能、农业工程等相关专业的**本科生、硕士生、博士生及访问学者**加入团队，同时欢迎国内外科研机构与企业开展学术交流与产业合作！
 
 ## 📮 Contact
 
