@@ -143,16 +143,39 @@ We are an interdisciplinary research group at the **College of Animal Science an
 
 <!-- 质感圆角图标阵列（skillicons.dev） -->
 <p>
-  <img src="https://skillicons.dev/icons?i=py,pytorch,opencv,docker,threejs,linux,git,githubactions&perline=8" alt="Core Tech Stack"/>
+  <img src="https://skillicons.dev/icons?i=py,pytorch,cpp,ros,opencv,blender,threejs,docker,linux,arduino,git,githubactions&perline=12" alt="Core Tech Stack"/>
 </p>
 
-<!-- 领域专有技术徽章 -->
+<!-- Core AI, Foundation Models & Knowledge Graphs -->
 <p>
+  <img src="https://img.shields.io/badge/Python-0D3B66?style=flat-square&logo=python&logoColor=white" alt="Python"/>
+  <img src="https://img.shields.io/badge/PyTorch-0D3B66?style=flat-square&logo=pytorch&logoColor=white" alt="PyTorch"/>
+  <img src="https://img.shields.io/badge/Hugging_Face-14607F?style=flat-square&logo=huggingface&logoColor=white" alt="Hugging Face"/>
+  <img src="https://img.shields.io/badge/vLLM-14607F?style=flat-square&logo=lightning&logoColor=white" alt="vLLM"/>
+  <img src="https://img.shields.io/badge/LangChain-19B3A6?style=flat-square&logo=langchain&logoColor=white" alt="LangChain"/>
+  <img src="https://img.shields.io/badge/Neo4j_KG-14607F?style=flat-square&logo=neo4j&logoColor=white" alt="Neo4j"/>
   <img src="https://img.shields.io/badge/Ultralytics_YOLO-0D3B66?style=flat-square&logo=ultralytics&logoColor=white" alt="YOLO"/>
-  <img src="https://img.shields.io/badge/Neo4j_Knowledge_Graph-14607F?style=flat-square&logo=neo4j&logoColor=white" alt="Neo4j"/>
-  <img src="https://img.shields.io/badge/ONNX_Runtime-19B3A6?style=flat-square&logo=onnx&logoColor=white" alt="ONNX"/>
-  <img src="https://img.shields.io/badge/NVIDIA_CUDA-0D3B66?style=flat-square&logo=nvidia&logoColor=white" alt="NVIDIA"/>
-  <img src="https://img.shields.io/badge/Hugging_Face-14607F?style=flat-square&logo=huggingface&logoColor=white" alt="HuggingFace"/>
+</p>
+
+<!-- Embodied AI, Robotics & Simulation -->
+<p>
+  <img src="https://img.shields.io/badge/ROS_2-0D3B66?style=flat-square&logo=ros&logoColor=white" alt="ROS 2"/>
+  <img src="https://img.shields.io/badge/NVIDIA_Isaac_Sim-14607F?style=flat-square&logo=nvidia&logoColor=white" alt="NVIDIA Isaac Sim"/>
+  <img src="https://img.shields.io/badge/MuJoCo-19B3A6?style=flat-square&logo=deepmind&logoColor=white" alt="MuJoCo"/>
+  <img src="https://img.shields.io/badge/Gazebo-14607F?style=flat-square&logo=gazebo&logoColor=white" alt="Gazebo"/>
+  <img src="https://img.shields.io/badge/LeRobot_/_VLA-19B3A6?style=flat-square&logo=huggingface&logoColor=white" alt="LeRobot / VLA"/>
+  <img src="https://img.shields.io/badge/OpenCV-14607F?style=flat-square&logo=opencv&logoColor=white" alt="OpenCV"/>
+  <img src="https://img.shields.io/badge/C++-0D3B66?style=flat-square&logo=cplusplus&logoColor=white" alt="C++"/>
+</p>
+
+<!-- Edge Inference, 3D Vision & Digital Twins -->
+<p>
+  <img src="https://img.shields.io/badge/NVIDIA_CUDA-0D3B66?style=flat-square&logo=nvidia&logoColor=white" alt="NVIDIA CUDA"/>
+  <img src="https://img.shields.io/badge/TensorRT-14607F?style=flat-square&logo=nvidia&logoColor=white" alt="TensorRT"/>
+  <img src="https://img.shields.io/badge/ONNX_Runtime-19B3A6?style=flat-square&logo=onnx&logoColor=white" alt="ONNX Runtime"/>
+  <img src="https://img.shields.io/badge/Open3D-19B3A6?style=flat-square" alt="Open3D"/>
+  <img src="https://img.shields.io/badge/Three.js-14607F?style=flat-square&logo=threedotjs&logoColor=white" alt="Three.js"/>
+  <img src="https://img.shields.io/badge/Docker-0D3B66?style=flat-square&logo=docker&logoColor=white" alt="Docker"/>
 </p>
 
 </div>
